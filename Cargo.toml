@@ -1,0 +1,10 @@
+[package]
+name = "reinforcement_learning"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.34.1"
+egui_plot = "0.35"
+rand = "0.10.1"
+rand_distr = "0.6.0"
